@@ -1,4 +1,5 @@
 <title>Minha Adega</title>
+<meta name="claude:search" content="Controle pessoal de uma adega de vinhos. Lista de garrafas com estado de consumo (guardar, pronto, beber logo), notas de críticos, preço e ficha técnica; filtro por tipo e por local (adega climatizada ou fora); diário de vinhos provados; avaliação de compras. Página de uma coluna com cartões, em português.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700&display=swap">
 <style>
@@ -65,6 +66,9 @@ input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-vis
 .pill{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:3px 8px;border-radius:999px;white-space:nowrap}
 .pill.ok{background:var(--ok-soft);color:var(--ok)} .pill.warn{background:var(--warn-soft);color:var(--warn)} .pill.bad{background:var(--bad-soft);color:var(--bad)} .pill.hold{background:var(--hold-soft);color:var(--hold)} .pill.young{background:var(--hold-soft);color:var(--hold);border:1px dashed var(--hold)} .pill.none{background:var(--surface2);color:var(--muted)}
 .pill.tipo{background:var(--accent-soft);color:var(--accent)}
+.pill.loc{background:var(--surface2);color:var(--muted);text-transform:none;letter-spacing:0} .pill.loc.in{color:var(--hold);background:var(--hold-soft)}
+.chip small{font-weight:500;opacity:.7;margin-left:3px;font-variant-numeric:tabular-nums}
+.loctoggle{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
 .pill.tipo.t-rose{background:var(--t-rose-soft);color:var(--t-rose)} .pill.tipo.t-branco{background:var(--t-branco-soft);color:var(--t-branco)}
 .pill.tipo.t-esp{background:var(--t-esp-soft);color:var(--t-esp)} .pill.tipo.t-doce{background:var(--t-doce-soft);color:var(--t-doce)}
 .empty{background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:28px 18px;text-align:center;color:var(--muted)}
@@ -230,6 +234,12 @@ label{display:block;font-size:12px;color:var(--muted);margin-bottom:4px;letter-s
     <button class="chip" data-t="Fortificado">Fortificado</button>
     <button class="chip" data-t="bebidos">Já bebidos</button>
   </div>
+  <div class="chips" id="localChips" style="margin-bottom:12px" aria-label="Onde está a garrafa">
+    <button class="chip" data-l="" aria-pressed="true">Onde: todas</button>
+    <button class="chip" data-l="Adega">Na adega <small id="locAdegaN"></small></button>
+    <button class="chip" data-l="Fora">Fora <small id="locForaN"></small></button>
+    <button class="chip" data-l="?">Sem local <small id="locNoneN"></small></button>
+  </div>
 
   <div class="list" id="list">
     <div class="empty"><b>Sua adega aparece aqui.</b><br>Toque em <b>+ Garrafa</b>, fotografe o rótulo e a ficha é preenchida para você.</div>
@@ -251,9 +261,14 @@ label{display:block;font-size:12px;color:var(--muted);margin-bottom:4px;letter-s
 (() => {
 const YEAR = new Date().getFullYear();
 const TIPOS = ["Tinto","Branco","Rosé","Espumante","Doce","Fortificado"];
+/* Where the bottle is: "Adega" (the climate-controlled cabinet, ADEGA_LUGARES slots) or "Fora" (outside it); "" = not told yet. */
+const ADEGA_LUGARES = 60;
+const LOCAIS = [["Adega","Adega climatizada"],["Fora","Fora da adega"]];
+function localLabel(l){ const m = LOCAIS.find(([k]) => k === l); return m ? m[1] : (l || "—"); }
+function localPill(w){ if (!w.local) return ""; const inA = w.local === "Adega"; return `<span class="pill loc ${inA ? "in" : ""}" title="${esc(localLabel(w.local))}">${inA ? "Na adega" : esc(w.local === "Fora" ? "Fora" : w.local)}</span>`; }
 const $ = (s, el=document) => el.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const state = { db:null, sample:null, downloads:null, assets:null, comments:null, canImages:false, pendingFoto:null, wines:[], consumos:[], filter:"todas", tipo:"", q:"", sort:"janela", loaded:false, canWrite:true };
+const state = { db:null, sample:null, downloads:null, assets:null, comments:null, canImages:false, pendingFoto:null, wines:[], consumos:[], filter:"todas", tipo:"", local:"", q:"", sort:"janela", loaded:false, canWrite:true };
 const blobUrl = id => id ? "/_blob/" + encodeURIComponent(id) : "";
 /* Shrink a camera photo before upload/sending: phones produce 10+ MB JPEGs that exhaust memory when several are on screen. */
 async function shrinkImage(file, max = 1600){
@@ -361,6 +376,8 @@ function filtered(){
     arr = arr.filter(w => (w.qtd|0) > 0);
     if (state.tipo) arr = arr.filter(w => w.tipo === state.tipo);
   }
+  if (state.local === "?") arr = arr.filter(w => !w.local);
+  else if (state.local) arr = arr.filter(w => w.local === state.local);
   if (state.filter === "agora") arr = arr.filter(w => janela(w).k === "ok");
   if (state.filter === "guardar") arr = arr.filter(w => ["hold","young"].includes(janela(w).k));
   if (state.filter === "urgente") arr = arr.filter(w => janela(w).k === "warn");
@@ -388,6 +405,9 @@ function renderTiles(){
   $("#tUrgente .n").textContent = sum(ativos.filter(w => janela(w).k === "warn"));
   $("#tPassou .n").textContent = sum(ativos.filter(w => janela(w).k === "bad"));
   $("#hdrCount").textContent = ativos.length ? `${ativos.length} rótulos` : "";
+  const nA = sum(ativos.filter(w => w.local === "Adega")), nF = sum(ativos.filter(w => w.local === "Fora")), nN = sum(ativos.filter(w => !w.local));
+  $("#locAdegaN").textContent = nA ? `${nA}/${ADEGA_LUGARES}` : ""; $("#locForaN").textContent = nF || ""; $("#locNoneN").textContent = nN || "";
+  const la = $("#localChips .chip[data-l='Adega']"); if (la) la.title = nA > ADEGA_LUGARES ? `${nA - ADEGA_LUGARES} garrafa(s) além dos ${ADEGA_LUGARES} lugares` : `${ADEGA_LUGARES - nA} lugar(es) livre(s) de ${ADEGA_LUGARES}`;
   document.querySelectorAll(".tile").forEach(t => t.setAttribute("aria-pressed", t.dataset.f === state.filter ? "true" : "false"));
 }
 function renderList(){
@@ -406,7 +426,7 @@ function renderList(){
     return `<div class="card" data-id="${esc(w.id)}" role="button" tabindex="0">
       <div class="name">${w.fotoId ? `<img class="thumb" src="${esc(blobUrl(w.fotoId))}" alt="" loading="lazy" decoding="async">` : ""}${esc(nomeCard(w))} <span style="color:var(--muted);font-weight:500">${esc(w.safra||"")}</span></div>
       <div class="right"><span class="qty">${w.qtd|0} gf</span></div>
-      <div class="state"><span class="pill ${j.k}">${esc(j.label)}</span>${j.a||j.b ? `<span class="win">janela ${j.a||"?"} a ${j.b||"?"}</span>` : ""}${j.k === "ok" && j.b && j.b - YEAR >= 7 ? `<span class="win calm">sem pressa, até ${j.b}</span>` : ""}</div>
+      <div class="state"><span class="pill ${j.k}">${esc(j.label)}</span>${localPill(w)}${j.a||j.b ? `<span class="win">janela ${j.a||"?"} a ${j.b||"?"}</span>` : ""}${j.k === "ok" && j.b && j.b - YEAR >= 7 ? `<span class="win calm">sem pressa, até ${j.b}</span>` : ""}</div>
       <div class="sub">${esc(sub)}</div>
       <div class="right"><span class="pill tipo ${tipoClass(w.tipo)}">${esc(w.tipo||"")}</span></div>
       <div class="foot"><div class="notas">${(() => { const q = qualidade(w); return q ? `<span class="nt q" title="qualidade ${q.s}, ${q.faixa}, confiança ${q.conf}"><b>Q</b> ${esc(q.s.toFixed(1))}</span>` : ""; })()}${notasCurtas(w) || `<span class="nt none">sem notas</span>`}</div><div class="pre">${precoCurto(w)}</div></div>
@@ -467,7 +487,7 @@ function formHtml(w = {}){
       <div class="field"><label for="f_data">Data da compra</label><input id="f_data" type="date" value="${esc(w.dataCompra)}"></div>
     </div>
     <div class="grid2" style="margin-top:10px">
-      <div class="field"><label for="f_local">Local na adega</label><input id="f_local" value="${esc(w.local)}" placeholder="Prateleira 2"></div>
+      <div class="field"><label for="f_local">Onde está</label><select id="f_local"><option value="" ${!w.local ? "selected" : ""}>Não informado</option>${(w.local && !LOCAIS.some(([k]) => k === w.local) ? [...LOCAIS, [w.local, w.local]] : LOCAIS).map(([k,l]) => `<option value="${esc(k)}" ${w.local === k ? "selected" : ""}>${esc(l)}</option>`).join("")}</select></div>
       <div class="field"><label for="f_obs">Observações</label><input id="f_obs" value="${esc(w.obs)}"></div>
     </div>
     <div class="row" style="margin-top:14px;justify-content:space-between">
@@ -947,6 +967,7 @@ function openDetail(id){
     ${precoCurto(w)}${w.preco ? "" : `<button class="btn small" id="btnPreco">Informar preço pago</button>`}
     ${(w.qtd|0) > 0 ? `<button class="btn primary small" id="btnBebi">🍷 Bebi uma</button>` : `<span class="note">Sem garrafas na adega.</span>`}
   </div>
+  ${(w.qtd|0) > 0 ? `<div class="loctoggle" id="locToggle"><span class="note">Onde está:</span>${LOCAIS.map(([k,l]) => `<button type="button" class="chip" data-l="${esc(k)}" aria-pressed="${w.local === k}">${esc(l)}</button>`).join("")}${w.local ? "" : `<span class="note">toque para marcar</span>`}</div>` : ""}
   <div class="sec">
     <h3>Quando beber</h3>
     ${f ? `${winBar}<div class="kv">
@@ -971,7 +992,7 @@ function openDetail(id){
       ${(w.pesquisa && w.pesquisa.status === "feita") ? "" : `<button class="btn small" id="btnPesq">Pedir pesquisa ao Claude</button>`}
     </div></div>
   <div class="sec"><h3>Compra</h3><div class="kv">
-    <div>Loja</div><div>${esc(w.loja||"—")}</div><div>Preço pago</div><div>${w.preco ? "R$ " + esc(w.preco) : "—"}</div><div>Preço de mercado</div><div>${f && f.precoEstimado ? esc(f.precoEstimado) + (f.verificadaEm ? "" : " (estimativa)") : "—"}</div><div>Data</div><div>${esc(w.dataCompra||"—")}</div><div>Local</div><div>${esc(w.local||"—")}</div><div>Obs.</div><div>${esc(w.obs||"—")}</div>
+    <div>Loja</div><div>${esc(w.loja||"—")}</div><div>Preço pago</div><div>${w.preco ? "R$ " + esc(w.preco) : "—"}</div><div>Preço de mercado</div><div>${f && f.precoEstimado ? esc(f.precoEstimado) + (f.verificadaEm ? "" : " (estimativa)") : "—"}</div><div>Data</div><div>${esc(w.dataCompra||"—")}</div><div>Local</div><div>${esc(localLabel(w.local))}</div><div>Obs.</div><div>${esc(w.obs||"—")}</div>
   </div></div>
   ${hist.length ? `<div class="sec"><h3>Histórico</h3><div class="hist">${hist.map(c => `<div><span>${esc(c.data||"")}${c.nota ? " · nota " + esc(c.nota) : ""}</span><span style="color:var(--muted);text-align:right">${esc(c.comentario||"")}</span></div>`).join("")}</div></div>` : ""}
   <div class="row" style="margin-top:8px">
@@ -986,6 +1007,13 @@ function openDetail(id){
   const bebi = $("#btnBebi"); if (bebi) bebi.onclick = () => openBebi(w);
   const pq = $("#btnPesq"); if (pq) pq.onclick = async () => { pq.disabled = true; await pedirPesquisa(w.id, w, true); };
   const bp = $("#btnPreco"); if (bp) bp.onclick = () => openPreco(w);
+  /* one tap marks where the bottle is; tapping the pressed one clears it. The snapshot listener redraws the sheet. */
+  document.querySelectorAll("#locToggle .chip").forEach(b => b.onclick = async () => {
+    const novo = w.local === b.dataset.l ? "" : b.dataset.l;
+    document.querySelectorAll("#locToggle .chip").forEach(x => x.disabled = true);
+    try { await state.db.doc("vinhos/"+w.id).update({ local: novo }); }
+    catch(e){ toast(dbErr(e)); document.querySelectorAll("#locToggle .chip").forEach(x => x.disabled = false); }
+  });
 }
 function openPreco(w){
   openSheet(`<h2>Preço pago</h2><div class="meta">${esc(nomeCompleto(w))} ${esc(w.safra||"")}${w.ficha && w.ficha.precoEstimado ? " · estimativa de mercado: " + esc(w.ficha.precoEstimado) : ""}</div>
@@ -1171,6 +1199,7 @@ async function exportCsv(){
 /* ---------- wiring ---------- */
 document.querySelectorAll(".tile").forEach(t => t.onclick = () => { state.filter = t.dataset.f; renderAll(); });
 document.querySelectorAll("#tipoChips .chip").forEach(c => c.onclick = () => { state.tipo = c.dataset.t; document.querySelectorAll("#tipoChips .chip").forEach(x => x.setAttribute("aria-pressed", x===c ? "true":"false")); renderList(); });
+document.querySelectorAll("#localChips .chip").forEach(c => c.onclick = () => { state.local = c.dataset.l; document.querySelectorAll("#localChips .chip").forEach(x => x.setAttribute("aria-pressed", x===c ? "true":"false")); renderList(); });
 $("#q").oninput = (e) => { state.q = e.target.value.trim(); renderList(); };
 $("#sort").onchange = (e) => { state.sort = e.target.value; renderList(); };
 $("#list").onclick = (e) => { const c = e.target.closest(".card"); if (c) openDetail(c.dataset.id); };

@@ -117,7 +117,9 @@ Gravar com `ArtifactData update` (pinar `if_version`) a ficha **completa** (o ce
   Rafael: quem ainda vai melhorar conta como Guardar), "No ápice" (dentro da faixa; com 7+ anos de janela pela frente o
   card mostra "sem pressa, até X", porque o vinho se mantém mas não melhora),
   "Pronto, após o ápice" (depois da faixa). Uma faixa é mais honesta que um ano único, que seria precisão falsa.
-- `ficha.verificadaEm` (ISO), `pesquisa: {status:"feita", feitaEm}`.
+- `ficha.verificadaEm` (ISO), `pesquisa: {status:"feita", feitaEm}` e **`pendente: false`** (campo de primeiro nível), também
+  quando a pesquisa for feita à mão pela sessão principal: em 26/11 três garrafas ficaram com o marcador ligado e a tarefa
+  as repesquisaria a cada disparo (corrigido em 08/12).
 Se já houver ficha, não sobrescrever `resumo`, `harmonizacao`, `decantar` a menos que estejam errados.
 Corrigir `produtor`/`uvas` do documento quando a leitura do rótulo tiver errado (ex.: Barbanera lido como Barbera).
 Foto: baixar para o scratchpad em pasta própria, reduzir a ≤1200 px, subir com `Artifact publish asset:true`, gravar o `id` em `fotoId`.
@@ -136,6 +138,8 @@ Responder no thread com o veredito em 3 a 5 linhas e resolver.
 ## Convenções
 
 - `pesquisa.status` (vinhos): `pendente` → `solicitada` (comentário enviado) → `feita`.
+- `local` (vinhos, v5.24): "Adega" (adega climatizada, 60 lugares), "Fora" ou vazio. Só o Rafael preenche, no app; a
+  pesquisa nunca altera. Não entra na ficha nem nas fontes.
 - `status` (pesquisas): `pendente` → `solicitada` → `verificada`. "Remover da lista" no app só marca `arquivada: true`
   (o documento continua no banco, para consulta futura); ao tratar pendências, ignorar documentos arquivados.
 - `adega/dados/vinhos.json` e `adega/dados/pesquisas.json`: cópias do banco feitas pela sessão principal de tempos em tempos.

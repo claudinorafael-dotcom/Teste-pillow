@@ -1,5 +1,6 @@
 [
  {
+  "_id": "0vdmifr906ko3mfiyoks",
   "criadoEm": "2026-11-26T04:27:55.925Z",
   "dataCompra": "",
   "denominacao": "Sant'Antimo DOC",
@@ -65,10 +66,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Sangiovese, Cabernet Sauvignon, Merlot",
-  "vinho": "Sassomagno",
-  "_id": "0vdmifr906ko3mfiyoks"
+  "vinho": "Sassomagno"
  },
  {
+  "_id": "1f8n6b2vpjy83rto1wst",
   "criadoEm": "2026-11-21T01:42:27.845Z",
   "dataCompra": "",
   "denominacao": "Rioja DOCa",
@@ -135,10 +136,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Tempranillo, Graciano (até 10%)",
-  "vinho": "Reserva",
-  "_id": "1f8n6b2vpjy83rto1wst"
+  "vinho": "Reserva"
  },
  {
+  "_id": "1sxp8mq9q11jbh3yn56i",
   "criadoEm": "2026-11-26T03:54:35.809Z",
   "dataCompra": "",
   "denominacao": "Gualtallary, Tupungato",
@@ -201,10 +202,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Cabernet Franc, Malbec",
-  "vinho": "Gran Enemigo Gualtallary Single Vineyard",
-  "_id": "1sxp8mq9q11jbh3yn56i"
+  "vinho": "Gran Enemigo Gualtallary Single Vineyard"
  },
  {
+  "_id": "2a2eiy4eo0rr2d4n0bli",
   "criadoEm": "2026-11-26T03:51:41.696Z",
   "dataCompra": "",
   "denominacao": "Brunello di Montalcino DOCG",
@@ -260,16 +261,16 @@
   },
   "preco": "",
   "produtor": "Castello Banfi",
-  "qtd": 2,
+  "qtd": 1,
   "regiao": "Toscana, Montalcino",
   "safra": "2014",
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Sangiovese",
-  "vinho": "Brunello di Montalcino",
-  "_id": "2a2eiy4eo0rr2d4n0bli"
+  "vinho": "Brunello di Montalcino"
  },
  {
+  "_id": "2n8wbfkm2kwy29hc1hpp",
   "criadoEm": "2026-11-26T03:41:29.194Z",
   "dataCompra": "",
   "denominacao": "IGP Comté Tolosan",
@@ -336,10 +337,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Malbec",
-  "vinho": "Malbec (Comté Tolosan)",
-  "_id": "2n8wbfkm2kwy29hc1hpp"
+  "vinho": "Malbec (Comté Tolosan)"
  },
  {
+  "_id": "33w72xx3936np33zt7wu",
   "criadoEm": "2026-11-26T04:26:26.080Z",
   "dataCompra": "",
   "denominacao": "Toscana IGT",
@@ -398,16 +399,16 @@
   },
   "preco": "",
   "produtor": "Jacopo Biondi Santi",
-  "qtd": 1,
+  "qtd": 0,
   "regiao": "Maremma Toscana (Castello di Montepò, Scansano)",
   "safra": "2017",
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Sangiovese e Merlot",
-  "vinho": "Braccale",
-  "_id": "33w72xx3936np33zt7wu"
+  "vinho": "Braccale"
  },
  {
+  "_id": "49ut5gyxb8068zrv0crt",
   "criadoEm": "2026-11-21T01:41:14.536Z",
   "dataCompra": "",
   "denominacao": "Los Chacayes",
@@ -475,10 +476,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Malbec",
-  "vinho": "IV Generación Single Block Gran Malbec",
-  "_id": "49ut5gyxb8068zrv0crt"
+  "vinho": "IV Generación Single Block Gran Malbec"
  },
  {
+  "_id": "4e8hyqvbhla5dlxug00t",
   "criadoEm": "2026-11-26T03:45:14.024Z",
   "dataCompra": "",
   "denominacao": "Amarone della Valpolicella Classico DOC",
@@ -545,10 +546,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Corvina, Rondinella, Molinara, Oseleta",
-  "vinho": "Nectar Costasera",
-  "_id": "4e8hyqvbhla5dlxug00t"
+  "vinho": "Nectar Costasera"
  },
  {
+  "_id": "4g38ej7qilvwe8j1fwyj",
   "criadoEm": "2026-11-26T03:46:41.314Z",
   "dataCompra": "",
   "denominacao": "San Rafael",
@@ -614,10 +615,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Malbec, Cabernet Sauvignon, Merlot, Petit Verdot",
-  "vinho": "Enzo Bianchi Gran Corte",
-  "_id": "4g38ej7qilvwe8j1fwyj"
+  "vinho": "Enzo Bianchi Gran Corte"
  },
  {
+  "_id": "52jh92ggkra9s5oof4yi",
   "criadoEm": "2026-11-21T01:40:22.473Z",
   "dataCompra": "",
   "denominacao": "Mendoza",
@@ -686,10 +687,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Malbec",
-  "vinho": "Angélica Zapata Malbec Alta",
-  "_id": "52jh92ggkra9s5oof4yi"
+  "vinho": "Angélica Zapata Malbec Alta"
  },
  {
+  "_id": "67g9vmelvoxw2vw9nr4y",
   "criadoEm": "2026-11-26T04:19:17.716Z",
   "dataCompra": "",
   "denominacao": "Toscana IGT",
@@ -756,10 +757,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Sangiovese Grosso (clone BBS11)",
-  "vinho": "Sassoalloro",
-  "_id": "67g9vmelvoxw2vw9nr4y"
+  "vinho": "Sassoalloro"
  },
  {
+  "_id": "6hgwhl6w4ye34g8h583g",
   "criadoEm": "2026-11-21T01:37:37.231Z",
   "dataCompra": "",
   "denominacao": "Valle de Casablanca",
@@ -826,10 +827,10 @@
   "tamanho": "750ml",
   "tipo": "Branco",
   "uvas": "Riesling",
-  "vinho": "Botanic Series Riesling",
-  "_id": "6hgwhl6w4ye34g8h583g"
+  "vinho": "Botanic Series Riesling"
  },
  {
+  "_id": "751eqlkzoznj4ea9dk06",
   "criadoEm": "2026-11-21T01:38:27.926Z",
   "dataCompra": "",
   "denominacao": "Valle del Maipo",
@@ -895,10 +896,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Cabernet Sauvignon, Cabernet Franc, Syrah, Carmenère",
-  "vinho": "Caballo Loco Grand Cru Maipo",
-  "_id": "751eqlkzoznj4ea9dk06"
+  "vinho": "Caballo Loco Grand Cru Maipo"
  },
  {
+  "_id": "7of2z8somj5eavbtnqo9",
   "criadoEm": "2026-11-20T15:09:56.240Z",
   "dataCompra": "",
   "denominacao": "Cachapoal Andes D.O.",
@@ -964,10 +965,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "71% Cabernet Sauvignon, 21% Syrah, 5% Petit Verdot, 2% Carménère, 1% Cabernet Franc",
-  "vinho": "Sideral",
-  "_id": "7of2z8somj5eavbtnqo9"
+  "vinho": "Sideral"
  },
  {
+  "_id": "87lk7hkijl5nhhcqoa3m",
   "criadoEm": "2026-11-26T04:19:48.301Z",
   "dataCompra": "",
   "denominacao": "Mendoza",
@@ -1032,10 +1033,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Malbec",
-  "vinho": "Pequeñas Producciones Malbec",
-  "_id": "87lk7hkijl5nhhcqoa3m"
+  "vinho": "Pequeñas Producciones Malbec"
  },
  {
+  "_id": "a9d6yyfvs0st2z0d0h85",
   "criadoEm": "2026-11-21T01:41:34.847Z",
   "dataCompra": "",
   "denominacao": "Rioja DOCa",
@@ -1105,10 +1106,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Tempranillo, Graciano",
-  "vinho": "Reserva",
-  "_id": "a9d6yyfvs0st2z0d0h85"
+  "vinho": "Reserva"
  },
  {
+  "_id": "aeeila07gw4pj7gml1x8",
   "criadoEm": "2026-11-26T04:20:20.463Z",
   "dataCompra": "",
   "denominacao": "Mendoza",
@@ -1175,10 +1176,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Malbec",
-  "vinho": "Angelica Zapata Malbec Alta",
-  "_id": "aeeila07gw4pj7gml1x8"
+  "vinho": "Angelica Zapata Malbec Alta"
  },
  {
+  "_id": "awf5d98uuvivgub4oh0f",
   "criadoEm": "2026-11-20T15:43:10.510Z",
   "dataCompra": "",
   "denominacao": "Patagonia IG",
@@ -1240,10 +1241,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Cabernet Franc, Malbec, Merlot, Cabernet Sauvignon",
-  "vinho": "Gran Reserva",
-  "_id": "awf5d98uuvivgub4oh0f"
+  "vinho": "Gran Reserva"
  },
  {
+  "_id": "b3qimaotlc60ejy34z9q",
   "criadoEm": "2026-11-20T13:59:32.989Z",
   "dataCompra": "",
   "denominacao": "Mendoza IG (Valle de Uco)",
@@ -1306,10 +1307,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "50% Cabernet Sauvignon, 50% Malbec",
-  "vinho": "Colección Cabernet-Malbec",
-  "_id": "b3qimaotlc60ejy34z9q"
+  "vinho": "Colección Cabernet-Malbec"
  },
  {
+  "_id": "b9ip5brx1kixctrtei8h",
   "criadoEm": "2026-11-21T23:09:33.768Z",
   "dataCompra": "",
   "denominacao": "Puente Alto",
@@ -1377,10 +1378,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Cabernet Sauvignon (84%), Carmenère (10%), Merlot (3%), Cabernet Franc (2%), Petit Verdot (1%)",
-  "vinho": "Epu",
-  "_id": "b9ip5brx1kixctrtei8h"
+  "vinho": "Epu"
  },
  {
+  "_id": "bjiyextu92357wc586u6",
   "criadoEm": "2026-11-26T04:26:54.264Z",
   "dataCompra": "",
   "denominacao": "DOC Alentejo (sub-região Évora)",
@@ -1446,10 +1447,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Trincadeira, Aragonez, Alfrocheiro, Periquita (Castelão), Moreto e Tinta Caiada",
-  "vinho": "Cartuxa Colheita Tinto",
-  "_id": "bjiyextu92357wc586u6"
+  "vinho": "Cartuxa Colheita Tinto"
  },
  {
+  "_id": "blfp76p1ek0fp6lzixzf",
   "criadoEm": "2026-11-26T03:51:00.625Z",
   "dataCompra": "",
   "denominacao": "Barolo DOCG",
@@ -1511,10 +1512,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Nebbiolo",
-  "vinho": "Barolo del Comune di Serralunga d'Alba",
-  "_id": "blfp76p1ek0fp6lzixzf"
+  "vinho": "Barolo del Comune di Serralunga d'Alba"
  },
  {
+  "_id": "c49y76f9bz8377ljxsk8",
   "criadoEm": "2026-11-26T03:42:02.073Z",
   "dataCompra": "",
   "denominacao": "Vinho Regional Alentejano",
@@ -1582,10 +1583,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Touriga Nacional",
-  "vinho": "Tradição Reserva",
-  "_id": "c49y76f9bz8377ljxsk8"
+  "vinho": "Tradição Reserva"
  },
  {
+  "_id": "ci3czm9n1dqadkbgt8ma",
   "criadoEm": "2026-11-26T04:26:07.109Z",
   "dataCompra": "",
   "denominacao": "Agrelo, Luján de Cuyo",
@@ -1652,10 +1653,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Cabernet Franc (85%) e Malbec (15%)",
-  "vinho": "Gran Enemigo Single Vineyard Agrelo",
-  "_id": "ci3czm9n1dqadkbgt8ma"
+  "vinho": "Gran Enemigo Single Vineyard Agrelo"
  },
  {
+  "_id": "dblgjcm10qp7qgh29ae8",
   "criadoEm": "2026-11-21T01:41:49.167Z",
   "dataCompra": "",
   "denominacao": "Valle de Uco",
@@ -1722,10 +1723,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Malbec, Cabernet Sauvignon, Syrah",
-  "vinho": "The President's Blend",
-  "_id": "dblgjcm10qp7qgh29ae8"
+  "vinho": "The President's Blend"
  },
  {
+  "_id": "dnfn50y014hwh1ob6dfe",
   "criadoEm": "2026-11-26T04:31:56.702Z",
   "dataCompra": "",
   "denominacao": "Toscana IGT",
@@ -1777,7 +1778,7 @@
   "loja": "",
   "obs": "",
   "pais": "Itália",
-  "pendente": true,
+  "pendente": false,
   "pesquisa": {
    "feitaEm": "2026-11-26T05:45:00.000Z",
    "pedidoEm": "2026-11-26T04:31:56.980Z",
@@ -1792,10 +1793,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Sangiovese Grosso (clone BBS11)",
-  "vinho": "Sassoalloro",
-  "_id": "dnfn50y014hwh1ob6dfe"
+  "vinho": "Sassoalloro"
  },
  {
+  "_id": "e9xoje30m2ph3ml4u9ka",
   "criadoEm": "2026-11-26T03:42:27.220Z",
   "dataCompra": "",
   "denominacao": "Champagne AOC",
@@ -1863,10 +1864,10 @@
   "tamanho": "750ml",
   "tipo": "Espumante",
   "uvas": "Pinot Noir, Chardonnay, Pinot Meunier",
-  "vinho": "Brut Carte Jaune",
-  "_id": "e9xoje30m2ph3ml4u9ka"
+  "vinho": "Brut Carte Jaune"
  },
  {
+  "_id": "eb7m0050smvn1kl0gscl",
   "criadoEm": "2026-11-20T16:05:37.183Z",
   "dataCompra": "",
   "denominacao": "Côtes de Provence AOP",
@@ -1933,10 +1934,10 @@
   "tamanho": "750ml",
   "tipo": "Rosé",
   "uvas": "Grenache, Cinsault, Syrah",
-  "vinho": "Grande Réserve",
-  "_id": "eb7m0050smvn1kl0gscl"
+  "vinho": "Grande Réserve"
  },
  {
+  "_id": "emyaikxdhijr9m60kw82",
   "criadoEm": "2026-11-20T16:52:11.583Z",
   "dataCompra": "",
   "denominacao": "Brunello di Montalcino DOCG",
@@ -2002,10 +2003,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Sangiovese",
-  "vinho": "Brunello di Montalcino",
-  "_id": "emyaikxdhijr9m60kw82"
+  "vinho": "Brunello di Montalcino"
  },
  {
+  "_id": "fgaqwq9a2tsgchd07j8h",
   "criadoEm": "2026-11-26T04:22:03.674Z",
   "dataCompra": "",
   "denominacao": "Toscana IGT",
@@ -2070,10 +2071,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Sangiovese Grosso (clone BBS11)",
-  "vinho": "Sassoalloro",
-  "_id": "fgaqwq9a2tsgchd07j8h"
+  "vinho": "Sassoalloro"
  },
  {
+  "_id": "fwr6uxjhd1pobw2gmb11",
   "criadoEm": "2026-11-26T04:32:14.447Z",
   "dataCompra": "",
   "denominacao": "Rioja DOCa",
@@ -2126,7 +2127,7 @@
   "loja": "",
   "obs": "",
   "pais": "Espanha",
-  "pendente": true,
+  "pendente": false,
   "pesquisa": {
    "feitaEm": "2026-11-26T05:55:00.000Z",
    "pedidoEm": "2026-11-26T04:32:14.848Z",
@@ -2141,10 +2142,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Tempranillo (cerca de 90%), Graciano e Mazuelo",
-  "vinho": "Reserva",
-  "_id": "fwr6uxjhd1pobw2gmb11"
+  "vinho": "Reserva"
  },
  {
+  "_id": "gps3dei1itlithp8re7m",
   "criadoEm": "2026-11-26T03:42:37.862Z",
   "dataCompra": "",
   "denominacao": "Champagne AOC",
@@ -2211,10 +2212,10 @@
   "tamanho": "750ml",
   "tipo": "Espumante",
   "uvas": "Chardonnay, Pinot Noir, Pinot Meunier",
-  "vinho": "Brut Réserve",
-  "_id": "gps3dei1itlithp8re7m"
+  "vinho": "Brut Réserve"
  },
  {
+  "_id": "gqub2bghagawd1ed2w9c",
   "criadoEm": "2026-11-20T15:44:43.059Z",
   "dataCompra": "",
   "denominacao": "Puglia IGT",
@@ -2275,10 +2276,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Primitivo e uvas tintas da Puglia, levemente apassitadas (o 'Barbanera' do rótulo é o produtor, não a uva Barbera)",
-  "vinho": "Legàmi Appassimento",
-  "_id": "gqub2bghagawd1ed2w9c"
+  "vinho": "Legàmi Appassimento"
  },
  {
+  "_id": "gran-enemigo-chacayes-2021",
   "criadoEm": "2026-11-20T14:40:00Z",
   "dataCompra": "",
   "denominacao": "Los Chacayes, Tunuyán (Valle de Uco)",
@@ -2336,10 +2337,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Cabernet Franc (85%) e Malbec (15%)",
-  "vinho": "Gran Enemigo Single Vineyard Chacayes",
-  "_id": "gran-enemigo-chacayes-2021"
+  "vinho": "Gran Enemigo Single Vineyard Chacayes"
  },
  {
+  "_id": "hp9pc8mfup0os2cfzg0w",
   "criadoEm": "2026-11-26T03:45:40.246Z",
   "dataCompra": "",
   "denominacao": "Barbaresco DOCG",
@@ -2406,10 +2407,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Nebbiolo",
-  "vinho": "Barbaresco",
-  "_id": "hp9pc8mfup0os2cfzg0w"
+  "vinho": "Barbaresco"
  },
  {
+  "_id": "hpnupdu86hqxxwpp2xqx",
   "criadoEm": "2026-11-26T03:46:00.759Z",
   "dataCompra": "",
   "denominacao": "Gattinara DOCG",
@@ -2475,10 +2476,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Nebbiolo (Spanna)",
-  "vinho": "Gattinara",
-  "_id": "hpnupdu86hqxxwpp2xqx"
+  "vinho": "Gattinara"
  },
  {
+  "_id": "i5t5jjoylcmhwfl8dro1",
   "criadoEm": "2026-11-26T04:31:21.089Z",
   "dataCompra": "",
   "denominacao": "Gualtallary, Tupungato",
@@ -2532,7 +2533,7 @@
   "loja": "",
   "obs": "",
   "pais": "Argentina",
-  "pendente": true,
+  "pendente": false,
   "pesquisa": {
    "feitaEm": "2026-11-26T05:55:00.000Z",
    "pedidoEm": "2026-11-26T04:31:21.484Z",
@@ -2547,10 +2548,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Cabernet Franc (cerca de 80 a 85%) e Malbec",
-  "vinho": "Gran Enemigo Gualtallary Single Vineyard",
-  "_id": "i5t5jjoylcmhwfl8dro1"
+  "vinho": "Gran Enemigo Gualtallary Single Vineyard"
  },
  {
+  "_id": "ixwgdnfzs0c755jsnn7x",
   "criadoEm": "2026-11-21T23:09:24.178Z",
   "dataCompra": "",
   "denominacao": "DOCa Rioja",
@@ -2618,10 +2619,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Garnacha (100%)",
-  "vinho": "Viña Monty Garnacha Reserva",
-  "_id": "ixwgdnfzs0c755jsnn7x"
+  "vinho": "Viña Monty Garnacha Reserva"
  },
  {
+  "_id": "jq6nxp8lq3kn1rvh2nkd",
   "criadoEm": "2026-11-26T03:53:40.978Z",
   "dataCompra": "",
   "denominacao": "Amarone della Valpolicella Classico DOCG",
@@ -2683,10 +2684,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Corvina, Corvinone, Rondinella, Oseleta",
-  "vinho": "Amarone della Valpolicella Classico",
-  "_id": "jq6nxp8lq3kn1rvh2nkd"
+  "vinho": "Amarone della Valpolicella Classico"
  },
  {
+  "_id": "jsy9v7i9fkr47dbl2c18",
   "criadoEm": "2026-11-20T19:31:25.697Z",
   "dataCompra": "",
   "denominacao": "Pinto Bandeira",
@@ -2752,10 +2753,10 @@
   "tamanho": "750ml",
   "tipo": "Espumante",
   "uvas": "Pinot Noir",
-  "vinho": "Extra Brut Vintage Rosé",
-  "_id": "jsy9v7i9fkr47dbl2c18"
+  "vinho": "Extra Brut Vintage Rosé"
  },
  {
+  "_id": "l93uty3yv1ih8t415gxs",
   "criadoEm": "2026-11-20T15:41:41.271Z",
   "dataCompra": "",
   "denominacao": "California AVA",
@@ -2817,10 +2818,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Cabernet Sauvignon",
-  "vinho": "Cabernet Sauvignon",
-  "_id": "l93uty3yv1ih8t415gxs"
+  "vinho": "Cabernet Sauvignon"
  },
  {
+  "_id": "mpr4jdk789ru05jp8b9n",
   "criadoEm": "2026-11-20T15:46:10.536Z",
   "dataCompra": "",
   "denominacao": "Chianti Riserva DOCG",
@@ -2880,10 +2881,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Sangiovese",
-  "vinho": "Guadalmare Chianti Riserva",
-  "_id": "mpr4jdk789ru05jp8b9n"
+  "vinho": "Guadalmare Chianti Riserva"
  },
  {
+  "_id": "navh1a3qzz2i0fuzdiyo",
   "criadoEm": "2026-11-21T01:38:01.986Z",
   "dataCompra": "",
   "denominacao": "Valle de Casablanca DO",
@@ -2953,10 +2954,10 @@
   "tamanho": "750ml",
   "tipo": "Rosé",
   "uvas": "Pinot Noir",
-  "vinho": "Botanic Series Rosé Pinot Noir",
-  "_id": "navh1a3qzz2i0fuzdiyo"
+  "vinho": "Botanic Series Rosé Pinot Noir"
  },
  {
+  "_id": "nfy2mqn65m8evaz48yaw",
   "criadoEm": "2026-11-20T16:52:55.368Z",
   "dataCompra": "",
   "denominacao": "D.O. Valle de Colchagua",
@@ -3021,10 +3022,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Carmenère",
-  "vinho": "1865 Selected Vineyards Las Lagunas",
-  "_id": "nfy2mqn65m8evaz48yaw"
+  "vinho": "1865 Selected Vineyards Las Lagunas"
  },
  {
+  "_id": "o690lvareqk1u4934774",
   "criadoEm": "2026-11-26T03:54:06.818Z",
   "dataCompra": "",
   "denominacao": "Barolo DOCG",
@@ -3086,10 +3087,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Nebbiolo",
-  "vinho": "Barolo",
-  "_id": "o690lvareqk1u4934774"
+  "vinho": "Barolo"
  },
  {
+  "_id": "pvotkslb0rb7iiy5v2mm",
   "criadoEm": "2026-11-26T04:28:22.922Z",
   "dataCompra": "",
   "denominacao": "Alto Agrelo, Luján de Cuyo",
@@ -3157,10 +3158,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Malbec",
-  "vinho": "Angelica Zapata Malbec Alta",
-  "_id": "pvotkslb0rb7iiy5v2mm"
+  "vinho": "Angelica Zapata Malbec Alta"
  },
  {
+  "_id": "q9zcr0wcc95c5y8bs0hu",
   "criadoEm": "2026-11-26T04:18:48.622Z",
   "dataCompra": "",
   "denominacao": "Mendoza",
@@ -3226,10 +3227,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Bonarda",
-  "vinho": "Parcela Nicola Catena Bonarda",
-  "_id": "q9zcr0wcc95c5y8bs0hu"
+  "vinho": "Parcela Nicola Catena Bonarda"
  },
  {
+  "_id": "qb8fp307t9d6inp8x4vz",
   "criadoEm": "2026-11-21T23:09:43.798Z",
   "dataCompra": "",
   "denominacao": "Veneto IGT",
@@ -3294,10 +3295,10 @@
   "tamanho": "750ml",
   "tipo": "Espumante",
   "uvas": "Pinot Grigio, Verduzzo Friulano",
-  "vinho": "Moxxé",
-  "_id": "qb8fp307t9d6inp8x4vz"
+  "vinho": "Moxxé"
  },
  {
+  "_id": "qi554afwwqlco2cbhw2p",
   "criadoEm": "2026-11-20T15:46:36.134Z",
   "dataCompra": "",
   "denominacao": "Mendoza",
@@ -3359,10 +3360,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Malbec",
-  "vinho": "Gran Mascota Malbec",
-  "_id": "qi554afwwqlco2cbhw2p"
+  "vinho": "Gran Mascota Malbec"
  },
  {
+  "_id": "rlkqakc2pmiwq76vekk6",
   "criadoEm": "2026-11-26T03:42:16.631Z",
   "dataCompra": "",
   "denominacao": "Valle de Curicó",
@@ -3429,10 +3430,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Cabernet Franc, Carmenère",
-  "vinho": "Caballo Loco Grand Cru Sagrada Familia",
-  "_id": "rlkqakc2pmiwq76vekk6"
+  "vinho": "Caballo Loco Grand Cru Sagrada Familia"
  },
  {
+  "_id": "s2hdc7nuijvr68suhy0g",
   "criadoEm": "2026-11-26T04:29:54.756Z",
   "dataCompra": "",
   "denominacao": "Valle de Colchagua DO",
@@ -3500,10 +3501,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Cabernet Sauvignon",
-  "vinho": "Alpha Special Cuvée",
-  "_id": "s2hdc7nuijvr68suhy0g"
+  "vinho": "Alpha Special Cuvée"
  },
  {
+  "_id": "s9g4q34hhle2rny8jkfi",
   "criadoEm": "2026-11-20T15:10:52.559Z",
   "dataCompra": "",
   "denominacao": "Agrelo, Luján de Cuyo",
@@ -3564,10 +3565,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Malbec",
-  "vinho": "Gran Malbec",
-  "_id": "s9g4q34hhle2rny8jkfi"
+  "vinho": "Gran Malbec"
  },
  {
+  "_id": "sassoalloro-2021",
   "criadoEm": "2026-11-20T12:00:00Z",
   "dataCompra": "",
   "denominacao": "Toscana IGT",
@@ -3627,10 +3628,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Sangiovese Grosso (clone BBS11)",
-  "vinho": "Sassoalloro 30º Anniversario",
-  "_id": "sassoalloro-2021"
+  "vinho": "Sassoalloro 30º Anniversario"
  },
  {
+  "_id": "sp79dwbn8itna8m0ti12",
   "criadoEm": "2026-11-26T03:51:13.445Z",
   "dataCompra": "",
   "denominacao": "Uruguay",
@@ -3693,10 +3694,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Tannat",
-  "vinho": "Massimo Deicas Tannat Cru",
-  "_id": "sp79dwbn8itna8m0ti12"
+  "vinho": "Massimo Deicas Tannat Cru"
  },
  {
+  "_id": "trlgfqlr1hh50oiletk5",
   "criadoEm": "2026-11-26T03:50:31.674Z",
   "dataCompra": "",
   "denominacao": "Mendoza",
@@ -3759,10 +3760,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Malbec",
-  "vinho": "Argentino",
-  "_id": "trlgfqlr1hh50oiletk5"
+  "vinho": "Argentino"
  },
  {
+  "_id": "tv0x782llpsrgsumohnk",
   "criadoEm": "2026-11-20T16:53:52.152Z",
   "dataCompra": "",
   "denominacao": "Gattinara DOCG",
@@ -3833,10 +3834,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "100% Nebbiolo (Spanna)",
-  "vinho": "Gattinara",
-  "_id": "tv0x782llpsrgsumohnk"
+  "vinho": "Gattinara"
  },
  {
+  "_id": "uhhzkjh028yomkucl5xn",
   "criadoEm": "2026-11-20T15:40:29.991Z",
   "dataCompra": "",
   "denominacao": "Rioja DOCa",
@@ -3899,10 +3900,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Tempranillo, Graciano, Mazuelo",
-  "vinho": "Faustino I Gran Reserva",
-  "_id": "uhhzkjh028yomkucl5xn"
+  "vinho": "Faustino I Gran Reserva"
  },
  {
+  "_id": "uhul73w671s6ch1ygyda",
   "criadoEm": "2026-11-21T01:42:09.155Z",
   "dataCompra": "",
   "denominacao": "Valle del Maipo",
@@ -3967,10 +3968,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Cabernet Sauvignon, Cabernet Franc",
-  "vinho": "Caballo Loco Grand Cru Maipo",
-  "_id": "uhul73w671s6ch1ygyda"
+  "vinho": "Caballo Loco Grand Cru Maipo"
  },
  {
+  "_id": "v38tpvnx2inq9xoqw1a3",
   "criadoEm": "2026-11-21T01:40:49.336Z",
   "dataCompra": "",
   "denominacao": "Barbera d'Alba DOC Superiore",
@@ -4038,10 +4039,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Barbera",
-  "vinho": "Barbera d'Alba Superiore",
-  "_id": "v38tpvnx2inq9xoqw1a3"
+  "vinho": "Barbera d'Alba Superiore"
  },
  {
+  "_id": "vvl4fnz4kmfqed3v0bnn",
   "criadoEm": "2026-11-20T19:27:04.687Z",
   "dataCompra": "",
   "denominacao": "Asti DOCG",
@@ -4105,10 +4106,10 @@
   "tamanho": "750ml",
   "tipo": "Espumante",
   "uvas": "Moscato Bianco",
-  "vinho": "Asti",
-  "_id": "vvl4fnz4kmfqed3v0bnn"
+  "vinho": "Asti"
  },
  {
+  "_id": "vxh10midr6zzd18052rx",
   "criadoEm": "2026-11-26T03:46:24.046Z",
   "dataCompra": "",
   "denominacao": "Gualtallary, Tupungato",
@@ -4175,10 +4176,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Cabernet Franc, Malbec",
-  "vinho": "Gualtallary Single Vineyard",
-  "_id": "vxh10midr6zzd18052rx"
+  "vinho": "Gualtallary Single Vineyard"
  },
  {
+  "_id": "wqnnu8uqi2q0lyk8v8sq",
   "criadoEm": "2026-11-26T03:41:02.820Z",
   "dataCompra": "",
   "denominacao": "Valle Calchaquí",
@@ -4248,10 +4249,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Malbec",
-  "vinho": "Estate Malbec",
-  "_id": "wqnnu8uqi2q0lyk8v8sq"
+  "vinho": "Estate Malbec"
  },
  {
+  "_id": "z01tlw4f2q2ty2y7bljp",
   "criadoEm": "2026-11-26T03:47:16.681Z",
   "dataCompra": "",
   "denominacao": "Valle de Apalta",
@@ -4317,10 +4318,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Carmenère e Cabernet Sauvignon (proporção da safra 2022 não publicada)",
-  "vinho": "Caballo Loco Grand Cru Apalta",
-  "_id": "z01tlw4f2q2ty2y7bljp"
+  "vinho": "Caballo Loco Grand Cru Apalta"
  },
  {
+  "_id": "z3bxc0kv031acr72fkoy",
   "criadoEm": "2026-11-20T15:45:14.545Z",
   "dataCompra": "",
   "denominacao": "Toscana IGT",
@@ -4383,10 +4384,10 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Sangiovese com Merlot (o 'Barbanera' do rótulo é o produtor)",
-  "vinho": "Governo all'uso Toscano",
-  "_id": "z3bxc0kv031acr72fkoy"
+  "vinho": "Governo all'uso Toscano"
  },
  {
+  "_id": "zpb7lnbo09cmwqd6b5o4",
   "criadoEm": "2026-11-26T03:53:29.995Z",
   "dataCompra": "",
   "denominacao": "Langhe DOC",
@@ -4448,7 +4449,6 @@
   "tamanho": "750ml",
   "tipo": "Tinto",
   "uvas": "Nebbiolo",
-  "vinho": "Langhe Nebbiolo",
-  "_id": "zpb7lnbo09cmwqd6b5o4"
+  "vinho": "Langhe Nebbiolo"
  }
 ]

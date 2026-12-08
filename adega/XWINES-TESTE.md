@@ -39,3 +39,7 @@ concorda com o Vivino. Não tem críticos, preço nem janela de consumo, e está
 - Teste do casamento com os 65 rótulos: 57 corretos (um deles na 2ª opção antes do ajuste de parênteses), 4 corretamente
   sem sugestão, 1 perdido (Barbanera Governo), 3 sugestões para vinhos fora do catálogo, que o Rafael recusa na confirmação.
 - Não feito: preencher `xw` nas 65 garrafas já cadastradas (elas já têm Vivino) e usar o catálogo na aba Pesquisa.
+- 08/12: conferido no visualizador de artifacts emulado (skill `artifact-emulator`, pasta com `index.html` + `xw/`) que a
+  página busca `xw/wineries.json` e os pedaços por caminho relativo: lista de vinícolas e busca em 0,1 s, três candidatos
+  para "Catena Zapata · Malbec Argentino 2019" (o certo em 1º, com média 4,56 em 45 avaliações da safra) e para
+  "Travaglini · Gattinara 2019"; confirmar preenche uvas, região e país e grava `xw`.
